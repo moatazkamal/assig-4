@@ -1,0 +1,45 @@
+{
+    "name": "ARControls",
+    "maps": [
+        {
+            "name": "Player",
+            "id": "b33a995d-b097-4024-b81e-b0c43f4e33a2",
+            "actions": [
+                {
+                    "name": "Tap",
+                    "type": "Button",
+                    "id": "86390e17-148e-483c-91e3-59823cb227fb",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "bd6bd1ff-54c1-4fb2-a037-d4521d06c47d",
+                    "path": "Listen",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Tap",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "c67e3412-c566-446c-80ee-3dbc8c8153a7",
+                    "path": "",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Tap",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
